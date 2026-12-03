@@ -1,4 +1,4 @@
-# eslint-plugin-wantedly [![npm version](https://badge.fury.io/js/eslint-plugin-wantedly.svg)](https://badge.fury.io/js/eslint-plugin-wantedly)
+# @wantedly/eslint-plugin-wantedly
 
 ## Rule details
 
@@ -22,9 +22,9 @@ This plugin provides the opinionated rules in Wantedly.
 ## Installation
 
 ```sh
-npm install --save eslint-plugin-wantedly
+npm install --save @wantedly/eslint-plugin-wantedly
 # or
-yarn add eslint-plugin-wantedly
+yarn add @wantedly/eslint-plugin-wantedly
 ```
 
 ## Usage
@@ -32,7 +32,7 @@ yarn add eslint-plugin-wantedly
 ### With "Flat Config"
 
 ```js
-import pluginWantedly from "eslint-plugin-wantedly";
+import pluginWantedly from "@wantedly/eslint-plugin-wantedly";
 
 export default [
   {

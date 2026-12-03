@@ -1,19 +1,19 @@
-# prettier-config-wantedly [![npm version](https://badge.fury.io/js/prettier-config-wantedly.svg)](https://badge.fury.io/js/prettier-config-wantedly)
+# @wantedly/prettier-config-wantedly
 
 Prettier configuration for Wantedly.
 
 ## Usage
 
-Install `prettier-config-wantedly`.
+Install `@wantedly/prettier-config-wantedly`.
 
 ```
-$ yarn add -D prettier-config-wantedly
+$ yarn add -D @wantedly/prettier-config-wantedly
 or
-$ npm install --save-dev prettier-config-wantedly
+$ npm install --save-dev @wantedly/prettier-config-wantedly
 ```
 
 And then, you use it in Prettier configraiton.
 
 ```
-"prettier-config-wantedly"
+"@wantedly/prettier-config-wantedly"
 ```

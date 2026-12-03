@@ -1,4 +1,4 @@
-# eslint-config-wantedly [![npm version](https://badge.fury.io/js/eslint-config-wantedly.svg)](https://badge.fury.io/js/eslint-config-wantedly)
+# @wantedly/eslint-config-wantedly
 
 ESLint config for Wantedly. It focuses the JavaScript linting.
 
@@ -11,7 +11,7 @@ If you're using ESLint v8 and under, please use eslint-config-wantedly version 3
 It exports configurations as "Flat config".
 
 ```js
-import { base as configWantedly } from "eslint-config-wantedly";
+import { base as configWantedly } from "@wantedly/eslint-config-wantedly";
 
 export default [
   ...configWantedly,

@@ -1,4 +1,4 @@
-# eslint-config-wantedly-typescript [![npm version](https://badge.fury.io/js/eslint-config-wantedly-typescript.svg)](https://badge.fury.io/js/eslint-config-wantedly-typescript)
+# @wantedly/eslint-config-wantedly-typescript
 
 ESLint config for Wantedly. It focuses the TypeScript linting.
 
@@ -11,7 +11,7 @@ If you're using ESLint v8 and under, please use eslint-config-wantedly-typescrip
 It exports configurations as "Flat config".
 
 ```js
-import { base as configWantedlyTS } from "eslint-config-wantedly-typescript";
+import { base as configWantedlyTS } from "@wantedly/eslint-config-wantedly-typescript";
 
 export default [
   ...configWantedlyTS,
