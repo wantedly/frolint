@@ -35,6 +35,9 @@ jobs:
       - name: Install dependencies
         run: yarn install --frozen-lockfile
 
+      - name: Build
+        run: yarn build
+
       - name: Run ESLint
         run: |
           BASE_BRANCH=${GITHUB_BASE_REF:-master}
