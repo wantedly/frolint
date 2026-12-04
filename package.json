@@ -36,8 +36,6 @@
     "lint": "eslint --cache",
     "build": "tsc -b packages/eslint-plugin-wantedly",
     "build:watch": "tsc -b packages/eslint-plugin-wantedly --watch",
-    "prerelease": "yarn install --force && yarn run build",
-    "release": "yarn changeset publish",
     "clean": "rm -rf packages/*/node_modules packages/*/lib packages/*/tsconfig.tsbuildinfo",
     "prepare": "husky"
   },

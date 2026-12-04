@@ -1,5 +1,4 @@
 # This workflow creates a release PR if changesets is existing
-# When the changesets PR is merged, it will create tags to Github and publish packages to GitHub Packages.
 name: Create Release Pull Request
 
 on:
@@ -22,9 +21,6 @@ jobs:
       - name: Checkout Repo
         uses: actions/checkout@v7
 
-      # registry-url writes the //npm.pkg.github.com/:_authToken line for NODE_AUTH_TOKEN.
-      # With scope set, only @wantedly/* resolves from GitHub Packages; everything else stays on npm.
-      # Every package declares publishConfig.registry, so `changeset publish` targets GitHub Packages.
       - name: Setup Node.js 24.x
         uses: actions/setup-node@v7
         with:
@@ -40,7 +36,7 @@ jobs:
       - name: Create Release Pull Request or Publish to GitHub Packages
         uses: changesets/action@v1
         with:
-          publish: yarn release
+          publish: yarn changeset publish
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
