@@ -10,7 +10,6 @@
     "@types/jest": "^27.4.0",
     "husky": "^9.1.7",
     "jest": "^29.7.0",
-    "lerna": "^4.0.0",
     "lint-staged": "^15.2.10",
     "mock-fs": "^5.0.0",
     "prettier": "^2.8.8",
@@ -37,8 +36,6 @@
     "lint": "eslint --cache",
     "build": "tsc -b packages/eslint-plugin-wantedly",
     "build:watch": "tsc -b packages/eslint-plugin-wantedly --watch",
-    "prerelease": "yarn install --force && yarn run build",
-    "release": "yarn changeset publish",
     "clean": "rm -rf packages/*/node_modules packages/*/lib packages/*/tsconfig.tsbuildinfo",
     "prepare": "husky"
   },

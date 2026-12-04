@@ -1,4 +1,4 @@
-# eslint-plugin-use-macros [![npm version](https://badge.fury.io/js/eslint-plugin-use-macros.svg)](https://badge.fury.io/js/eslint-plugin-use-macros)
+# @wantedly/eslint-plugin-use-macros
 
 ## Rule details
 
@@ -42,9 +42,9 @@ const QUERY = gql`
 ## Installation
 
 ```sh
-npm install --save eslint-plugin-use-macros
+npm install --save @wantedly/eslint-plugin-use-macros
 # or
-yarn add eslint-plugin-use-macros
+yarn add @wantedly/eslint-plugin-use-macros
 ```
 
 ## Usage
@@ -52,7 +52,7 @@ yarn add eslint-plugin-use-macros
 ### With "Flat Config"
 
 ```js
-import pluginUseMacros from "eslint-plugin-use-macros";
+import pluginUseMacros from "@wantedly/eslint-plugin-use-macros";
 
 export default [
   {
