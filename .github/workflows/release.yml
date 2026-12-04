@@ -19,10 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: Setup Node.js 24.x
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 24.x
           registry-url: https://npm.pkg.github.com
@@ -34,7 +34,7 @@ jobs:
       - run: yarn build
 
       - name: Create Release Pull Request or Publish to GitHub Packages
-        uses: changesets/action@v1
+        uses: changesets/action@v1.9.0
         with:
           publish: yarn changeset publish
         env:
