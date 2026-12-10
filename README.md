@@ -8,28 +8,34 @@ The `frolint` CLI is deprecated and has been removed from this repository. Its l
 
 ## Packages
 
-- [eslint-config-wantedly-typescript](https://github.com/wantedly/frolint/tree/master/packages/eslint-config-wantedly-typescript) [![npm version](https://badge.fury.io/js/eslint-config-wantedly-typescript.svg)](https://badge.fury.io/js/eslint-config-wantedly-typescript)
-- [eslint-config-wantedly](https://github.com/wantedly/frolint/tree/master/packages/eslint-config-wantedly) [![npm version](https://badge.fury.io/js/eslint-config-wantedly.svg)](https://badge.fury.io/js/eslint-config-wantedly)
-- [eslint-plugin-use-macros](https://github.com/wantedly/frolint/tree/master/packages/eslint-plugin-use-macros) [![npm version](https://badge.fury.io/js/eslint-plugin-use-macros.svg)](https://badge.fury.io/js/eslint-plugin-use-macros)
-- [eslint-plugin-wantedly](https://github.com/wantedly/frolint/tree/master/packages/eslint-plugin-wantedly) [![npm version](https://badge.fury.io/js/eslint-plugin-wantedly.svg)](https://badge.fury.io/js/eslint-plugin-wantedly)
-- [prettier-config-wantedly](https://github.com/wantedly/frolint/tree/master/packages/prettier-config-wantedly) [![npm version](https://badge.fury.io/js/prettier-config-wantedly.svg)](https://badge.fury.io/js/prettier-config-wantedly)
+- [@wantedly/eslint-config-wantedly-typescript](https://github.com/wantedly/frolint/tree/master/packages/eslint-config-wantedly-typescript)
+- [@wantedly/eslint-config-wantedly](https://github.com/wantedly/frolint/tree/master/packages/eslint-config-wantedly)
+- [@wantedly/eslint-plugin-use-macros](https://github.com/wantedly/frolint/tree/master/packages/eslint-plugin-use-macros)
+- [@wantedly/eslint-plugin-wantedly](https://github.com/wantedly/frolint/tree/master/packages/eslint-plugin-wantedly)
+- [@wantedly/prettier-config-wantedly](https://github.com/wantedly/frolint/tree/master/packages/prettier-config-wantedly)
 
-<details>
+## Installation
 
-```fish
-# Create above list with fish shell script
-for package in (ls packages)
-    echo "- [$package](https://github.com/wantedly/frolint/tree/master/packages/$package) [![npm version](https://badge.fury.io/js/$package.svg)](https://badge.fury.io/js/$package)"
-end
+The packages are published to [GitHub Packages](https://github.com/orgs/wantedly/packages?repo_name=frolint) only, under the `@wantedly` scope. Point the scope at GitHub Packages in your project's `.npmrc`:
+
+```
+@wantedly:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
 ```
 
-</details>
+`NODE_AUTH_TOKEN` must be a token with the `read:packages` scope (in GitHub Actions, `secrets.GITHUB_TOKEN` with `packages: read`). Then install as usual:
+
+```sh
+yarn add -D @wantedly/eslint-config-wantedly-typescript @wantedly/prettier-config-wantedly
+```
+
+The unscoped packages on npm (`eslint-config-wantedly` and so on) are no longer updated.
 
 ## How to contribute
 
 PRs are welcome, see the current issues open.
 
-This is a [Yarn workspaces](https://classic.yarnpkg.com/en/docs/workspaces/) monorepo, and releases are managed with [Changesets](https://github.com/changesets/changesets).
+This is a [Yarn workspaces](https://classic.yarnpkg.com/en/docs/workspaces/) monorepo, and releases are managed with [Changesets](https://github.com/changesets/changesets). Merging the release PR publishes the changed packages to GitHub Packages.
 
 Clone the repository and run
 

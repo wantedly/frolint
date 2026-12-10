@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Monorepo of Wantedly's shared JavaScript/TypeScript linting and formatting packages, published to npm. Managed with Yarn workspaces + Lerna (`version: independent`), released via Changesets.
+Monorepo of Wantedly's shared JavaScript/TypeScript linting and formatting packages, published to GitHub Packages only, under the `@wantedly` scope (`@wantedly/eslint-config-wantedly` etc.; directory names stay unscoped). Managed with Yarn workspaces, released via Changesets.
 
 ## Commands
 
@@ -39,7 +39,9 @@ Changesets, not manual version bumps. Add a changeset for any user-visible chang
 yarn changeset
 ```
 
-Pushing to `master` opens/updates a release PR (`.github/workflows/release.yml`); merging it publishes to npm.
+Pushing to `master` opens/updates a release PR (`.github/workflows/release.yml`); merging it runs `changeset publish`, which publishes to GitHub Packages through each package's `publishConfig.registry`. Nothing goes to npm; the unscoped npm packages are frozen at their last versions.
+
+Internal dependencies use the scoped names (`@wantedly/eslint-plugin-use-macros`, `@wantedly/eslint-plugin-wantedly`). Yarn links them to the workspace locally; consumers resolve them from GitHub Packages.
 
 ## Architecture
 

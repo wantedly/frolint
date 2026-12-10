@@ -20,7 +20,7 @@ jobs:
         id: yarn-cache-dir-path
         run: echo "dir=$(yarn cache dir)" >> $GITHUB_OUTPUT
 
-      - name: Restore cache for yarn and lerna
+      - name: Restore cache for yarn
         uses: actions/cache@v6.1.0
         id: yarn-cache
         with:
@@ -34,6 +34,9 @@ jobs:
 
       - name: Install dependencies
         run: yarn install --frozen-lockfile
+
+      - name: Build
+        run: yarn build
 
       - name: Run ESLint
         run: |
@@ -60,7 +63,7 @@ jobs:
         id: yarn-cache-dir-path
         run: echo "dir=$(yarn cache dir)" >> $GITHUB_OUTPUT
 
-      - name: Restore cache for yarn and lerna
+      - name: Restore cache for yarn
         uses: actions/cache@v6.1.0
         id: yarn-cache
         with:
@@ -100,7 +103,7 @@ jobs:
         id: yarn-cache-dir-path
         run: echo "dir=$(yarn cache dir)" >> $GITHUB_OUTPUT
 
-      - name: Restore cache for yarn and lerna
+      - name: Restore cache for yarn
         uses: actions/cache@v6.1.0
         id: yarn-cache
         with:
