@@ -13,7 +13,7 @@
     "lint-staged": "^15.2.10",
     "mock-fs": "^5.0.0",
     "prettier": "^2.8.8",
-    "scaffdog": "^1.0.1",
+    "scaffdog": "^1.0.1 || ^4.0.0",
     "ts-jest": "^29.1.1",
     "typescript": "^5"
   },
